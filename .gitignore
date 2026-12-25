@@ -1,0 +1,11 @@
+.env
+.env.*
+*.log
+*.zip
+__pycache__/
+*.pyc
+node_modules/
+.netlify/
+.vercel/
+.DS_Store
+Thumbs.db
